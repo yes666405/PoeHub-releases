@@ -1,11 +1,18 @@
 {
     "Hub":  {
-                "Version":  "1.3",
+                "Version":  "1.4",
                 "Date":  "2026-12-05",
-                "Zip":  "releases/PoeHub-1.3.zip",
-                "Sha256":  "e9338a466486c909b434fd4a675cb9d706e8cdc8901b7a3f6f47f4f9a18be67f",
-                "Size":  604698,
+                "Zip":  "releases/PoeHub-1.4.zip",
+                "Sha256":  "dc471a8bb50c89d89144fb1ce7daa60103c555606fa1f131c8f659d8ca238770",
+                "Size":  604458,
                 "Notes":  [
+                              {
+                                  "Date":  "2026-12-05",
+                                  "Version":  "1.4",
+                                  "Items":  [
+                                                "不再自動建立桌面和開始選單捷徑（1.3 建的會自動清掉）"
+                                            ]
+                              },
                               {
                                   "Date":  "2026-12-05",
                                   "Version":  "1.3",
