@@ -1,6 +1,6 @@
 # POE 工具中心 發行頁
 
-最新版：**1.4**（2026-12-05）
+最新版：**1.4**（2026-12-12）
 
 **[⬇ 點這裡直接下載 PoeHub.zip](https://github.com/yes666405/PoeHub-releases/raw/main/PoeHub.zip)**（不用登入、不用 GitHub 帳號；這個網址固定，永遠是最新版）
 

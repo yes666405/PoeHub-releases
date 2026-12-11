@@ -35,12 +35,19 @@
             },
     "Tools":  {
                   "NSNinja":  {
-                                  "Version":  "2.3",
-                                  "Date":  "2026-12-04",
-                                  "Zip":  "releases/NSNinja-2.3.zip",
-                                  "Sha256":  "be4b701db89a6f2c1181539f0cbddf264fb498fb97851caa5e4e7e53c4d99c27",
-                                  "Size":  489592,
+                                  "Version":  "2.3.1",
+                                  "Date":  "2026-12-12",
+                                  "Zip":  "releases/NSNinja-2.3.1.zip",
+                                  "Sha256":  "c4efbfa6a85fd6e21dab63fffcfeefd8268d9a3b1a7210b711f8cd3a684db0dc",
+                                  "Size":  490366,
                                   "Notes":  [
+                                                {
+                                                    "Date":  "2026-12-12",
+                                                    "Version":  "2.3.1",
+                                                    "Items":  [
+                                                                  "聯盟結束時（例如 POE2 1.0 開服）自動換成新的賽季聯盟，背景更新不會再一直失敗"
+                                                              ]
+                                                },
                                                 {
                                                     "Date":  "2026-12-04",
                                                     "Version":  "2.3",
