@@ -58,13 +58,21 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.0.0",
-                                   "Date":  "2026-12-04",
-                                   "Zip":  "releases/PoeTrade-2.0.0.zip",
-                                   "Sha256":  "42d8b1b42e50e6870a4cca83a6090b1a00a334252d21f2c8d3f0cf66aad5433b",
-                                   "Size":  146095119,
+                                   "Version":  "2.1.0",
+                                   "Date":  "2026-12-12",
+                                   "Zip":  "releases/PoeTrade-2.1.0.zip",
+                                   "Sha256":  "5d37e6da265f14ac6ff49b72d57302733873fab620c94b9c3b0f890ba9f40f4a",
+                                   "Size":  146105594,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-12",
+                                                     "Version":  "2.1.0",
+                                                     "Items":  [
+                                                                   "POE2 換成 1.0 的物品和詞綴資料",
+                                                                   "認得刺客的普洛斯彼羅之幣，可以查價"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-04",
                                                      "Version":  "2.0.0",
