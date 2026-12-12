@@ -58,13 +58,21 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.1.0",
+                                   "Version":  "2.1.1",
                                    "Date":  "2026-12-12",
-                                   "Zip":  "releases/PoeTrade-2.1.0.zip",
-                                   "Sha256":  "5d37e6da265f14ac6ff49b72d57302733873fab620c94b9c3b0f890ba9f40f4a",
-                                   "Size":  146105594,
+                                   "Zip":  "releases/PoeTrade-2.1.1.zip",
+                                   "Sha256":  "d0f267830f30651dff461b39ce5bdf6bf64de5b25db0e2befbce10eed5e6af19",
+                                   "Size":  146121629,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-12",
+                                                     "Version":  "2.1.1",
+                                                     "Items":  [
+                                                                   "POE2 補上 1.0 新傳奇（例如骨融、艾格納、死神之手）和新詞綴",
+                                                                   "換底材的傳奇（例如不朽繫命）新舊版都查得到"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-12",
                                                      "Version":  "2.1.0",
