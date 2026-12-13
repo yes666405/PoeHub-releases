@@ -1,11 +1,19 @@
 {
     "Hub":  {
-                "Version":  "1.4",
-                "Date":  "2026-12-05",
-                "Zip":  "releases/PoeHub-1.4.zip",
-                "Sha256":  "dc471a8bb50c89d89144fb1ce7daa60103c555606fa1f131c8f659d8ca238770",
-                "Size":  604458,
+                "Version":  "1.5",
+                "Date":  "2026-12-13",
+                "Zip":  "releases/PoeHub-1.5.zip",
+                "Sha256":  "baf5b8adaa6b7deba2f1d7a17db893d4537add9c3ea3cd7e3a175d00a0f48354",
+                "Size":  607772,
                 "Notes":  [
+                              {
+                                  "Date":  "2026-12-13",
+                                  "Version":  "1.5",
+                                  "Items":  [
+                                                "修正有些電腦打開只有黑視窗：畫面出不來時自動改成不用顯示卡加速再開一次",
+                                                "還是出不來時，視窗上會寫出原因和做法，並留下紀錄檔 logs\\ui.txt"
+                                            ]
+                              },
                               {
                                   "Date":  "2026-12-05",
                                   "Version":  "1.4",
