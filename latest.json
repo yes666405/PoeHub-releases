@@ -51,12 +51,19 @@
             },
     "Tools":  {
                   "NSNinja":  {
-                                  "Version":  "2.3.1",
-                                  "Date":  "2026-12-12",
-                                  "Zip":  "releases/NSNinja-2.3.1.zip",
-                                  "Sha256":  "c4efbfa6a85fd6e21dab63fffcfeefd8268d9a3b1a7210b711f8cd3a684db0dc",
-                                  "Size":  490366,
+                                  "Version":  "2.3.2",
+                                  "Date":  "2026-12-13",
+                                  "Zip":  "releases/NSNinja-2.3.2.zip",
+                                  "Sha256":  "5604e86b7c50bfd0b295de16731ea1eaef3937b81883e485fe7fcbc8cdfe202b",
+                                  "Size":  490440,
                                   "Notes":  [
+                                                {
+                                                    "Date":  "2026-12-13",
+                                                    "Version":  "2.3.2",
+                                                    "Items":  [
+                                                                  "修正按「讀取 GGG 清單」或更新訂閱時，GGG 視窗一片空白、讀不到東西"
+                                                              ]
+                                                },
                                                 {
                                                     "Date":  "2026-12-12",
                                                     "Version":  "2.3.1",
