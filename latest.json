@@ -51,12 +51,19 @@
             },
     "Tools":  {
                   "NSNinja":  {
-                                  "Version":  "2.3.2",
+                                  "Version":  "2.3.3",
                                   "Date":  "2026-12-13",
-                                  "Zip":  "releases/NSNinja-2.3.2.zip",
-                                  "Sha256":  "5604e86b7c50bfd0b295de16731ea1eaef3937b81883e485fe7fcbc8cdfe202b",
-                                  "Size":  490440,
+                                  "Zip":  "releases/NSNinja-2.3.3.zip",
+                                  "Sha256":  "ecd984b237bbd2901dec0446fdd10af6f67c371067acd3c31ba8e2f63b2ca5af",
+                                  "Size":  490645,
                                   "Notes":  [
+                                                {
+                                                    "Date":  "2026-12-13",
+                                                    "Version":  "2.3.3",
+                                                    "Items":  [
+                                                                  "poe.ninja 標成「資料不足」的價格不再拿來分級（例如富豪石碎片被怪價標成神聖石），維持原本過濾器的樣式"
+                                                              ]
+                                                },
                                                 {
                                                     "Date":  "2026-12-13",
                                                     "Version":  "2.3.2",
