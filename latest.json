@@ -145,12 +145,20 @@
                                                    ]
                                      },
                   "ModReveal":  {
-                                    "Version":  "1.1",
-                                    "Date":  "2026-12-04",
-                                    "Zip":  "releases/ModReveal-1.1.zip",
-                                    "Sha256":  "032196ca565024db072ff30b82e0b4e6c7af8c632f1104de72cdafe5fa116959",
-                                    "Size":  341030,
+                                    "Version":  "1.2",
+                                    "Date":  "2026-12-14",
+                                    "Zip":  "releases/ModReveal-1.2.zip",
+                                    "Sha256":  "78d5842e7274de1a3fbc51549f0a2e782be71b9114c936248bb8a7741ffd214c",
+                                    "Size":  359164,
                                     "Notes":  [
+                                                  {
+                                                      "Date":  "2026-12-14",
+                                                      "Version":  "1.2",
+                                                      "Items":  [
+                                                                    "POE2 1.0 的詞綴資料更新，新武器（匕首、單手劍、雙手劍、單手斧、雙手斧、連枷、陷阱）與新盾牌（塔盾、圓盾、紋章盾）都查得到",
+                                                                    "新類型 poe2db 還沒公布出現權重，機率先顯示「？」，T 數與範圍照常顯示"
+                                                                ]
+                                                  },
                                                   {
                                                       "Date":  "2026-12-04",
                                                       "Version":  "1.1",
