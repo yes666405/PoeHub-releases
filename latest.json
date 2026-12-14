@@ -88,13 +88,22 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.1.2",
-                                   "Date":  "2026-12-13",
-                                   "Zip":  "releases/PoeTrade-2.1.2.zip",
-                                   "Sha256":  "1a0084e2d926f1025f50b0ac17f9f5829e669d4dcb8f0286b4487695b719d541",
-                                   "Size":  146153104,
+                                   "Version":  "2.1.3",
+                                   "Date":  "2026-12-15",
+                                   "Zip":  "releases/PoeTrade-2.1.3.zip",
+                                   "Sha256":  "e6967fb8f303bac538e159da91d6470ed28ab9ed7ca6a0eed3b6cb8c77144e44",
+                                   "Size":  146153155,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-15",
+                                                     "Version":  "2.1.3",
+                                                     "Items":  [
+                                                                   "POE2 查一般裝備時上排多了稀有度四選一（不限／普通／魔法／稀有），魔法裝可以只跟魔法裝比價",
+                                                                   "掛單改用 poe.ninja 匯率由便宜到貴排序（官方會把崇高石排在混沌石後面）",
+                                                                   "比值小窗可以選無效石、機會石、瓦爾寶珠"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-13",
                                                      "Version":  "2.1.2",
