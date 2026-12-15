@@ -186,12 +186,20 @@
                                               ]
                                 },
                   "ExpeditionPrice":  {
-                                          "Version":  "1.0",
-                                          "Date":  "2026-12-04",
-                                          "Zip":  "releases/ExpeditionPrice-1.0.zip",
-                                          "Sha256":  "2ed8b2f3af90711820fa7047730b080435eb219b9ec167758e775d75e8ead46d",
-                                          "Size":  102639,
+                                          "Version":  "1.0.1",
+                                          "Date":  "2026-12-16",
+                                          "Zip":  "releases/ExpeditionPrice-1.0.1.zip",
+                                          "Sha256":  "899f85792dda1bdfffc970f4a2a0bfdc15b74ba51184ca36cef9d1cee12840bf",
+                                          "Size":  108985,
                                           "Notes":  [
+                                                        {
+                                                            "Date":  "2026-12-16",
+                                                            "Version":  "1.0.1",
+                                                            "Items":  [
+                                                                          "名稱資料依 1.0 更新：新符文（例如崇敬解放符文）查得到價格",
+                                                                          "有等級的物品（例如奇術熔劑（等級16））查得到價格"
+                                                                      ]
+                                                        },
                                                         {
                                                             "Date":  "2026-12-04",
                                                             "Version":  "1.0",
