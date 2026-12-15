@@ -1,11 +1,19 @@
 {
     "Hub":  {
-                "Version":  "1.6",
-                "Date":  "2026-12-13",
-                "Zip":  "releases/PoeHub-1.6.zip",
-                "Sha256":  "9e7c68ead03ae93057c85c663d40714bc4344106ae0af646f227ebc10a12bccd",
-                "Size":  607911,
+                "Version":  "1.7.0",
+                "Date":  "2026-12-16",
+                "Zip":  "releases/PoeHub-1.7.0.zip",
+                "Sha256":  "ddb1e5612e214c4576fcfd13b6ea9cd1198ade68b9fa190d9ff05b0c5ea01109",
+                "Size":  608091,
                 "Notes":  [
+                              {
+                                  "Date":  "2026-12-16",
+                                  "Version":  "1.7.0",
+                                  "Items":  [
+                                                "快捷鍵頁可以改新工具「開荒清單」的快捷鍵（開關設定、縮成一行、顯示／隱藏）",
+                                                "快捷鍵可以設成 Shift+Tab 這類「修飾鍵＋Tab」"
+                                            ]
+                              },
                               {
                                   "Date":  "2026-12-13",
                                   "Version":  "1.6",
@@ -194,12 +202,20 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.0",
+                                        "Version":  "0.9.1",
                                         "Date":  "2026-12-16",
-                                        "Zip":  "releases/CampaignCheck-0.9.0.zip",
-                                        "Sha256":  "7268ad451cefa0bbaa45c0178dc083634e5634cbbd555772d90be44044f7783f",
-                                        "Size":  38024,
+                                        "Zip":  "releases/CampaignCheck-0.9.1.zip",
+                                        "Sha256":  "78548fbd5bd3bab70f337ba9f1855f157ce1a922e04ba549123e5d606e6acce9",
+                                        "Size":  38091,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-16",
+                                                          "Version":  "0.9.1",
+                                                          "Items":  [
+                                                                        "第一次開就產生設定檔，工具中心的快捷鍵頁可以直接改",
+                                                                        "修正快捷鍵設成數字鍵時沒有作用"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-16",
                                                           "Version":  "0.9.0",
