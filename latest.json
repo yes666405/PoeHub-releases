@@ -96,13 +96,21 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.1.3",
-                                   "Date":  "2026-12-15",
-                                   "Zip":  "releases/PoeTrade-2.1.3.zip",
-                                   "Sha256":  "e6967fb8f303bac538e159da91d6470ed28ab9ed7ca6a0eed3b6cb8c77144e44",
-                                   "Size":  146153155,
+                                   "Version":  "2.1.4",
+                                   "Date":  "2026-12-16",
+                                   "Zip":  "releases/PoeTrade-2.1.4.zip",
+                                   "Sha256":  "6f9beb8971f434d6319d6adaa7eabef610640e911cb4f90a358aaea4e35db52c",
+                                   "Size":  146153589,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-16",
+                                                     "Version":  "2.1.4",
+                                                     "Items":  [
+                                                                   "POE2 揭露後的褻瀆詞綴（例如匕首的「最大穿刺數量」）查得到了，不再顯示無法使用此詞綴",
+                                                                   "比值設定每一行多了左右對調按鈕"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-15",
                                                      "Version":  "2.1.3",
