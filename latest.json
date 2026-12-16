@@ -239,12 +239,21 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.3",
+                                        "Version":  "0.9.4",
                                         "Date":  "2026-12-16",
-                                        "Zip":  "releases/CampaignCheck-0.9.3.zip",
-                                        "Sha256":  "a785389c8c533c46d72faca84d0b3bb4bcd9a9114dd275edec8b42d8d3fe976a",
-                                        "Size":  47479,
+                                        "Zip":  "releases/CampaignCheck-0.9.4.zip",
+                                        "Sha256":  "9118b33718305e44c68754a6123f4791ec842dc0a05dbe1ab2c9f116a14dcc0b",
+                                        "Size":  51040,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-16",
+                                                          "Version":  "0.9.4",
+                                                          "Items":  [
+                                                                        "新增模式：開季／重練，兩個模式的設定分開記",
+                                                                        "開季時清單多一格「這區可以拿」：所在區域可以順便打的怪、開的寶箱和拿到的寶石道具（資料取自 poe2way）",
+                                                                        "設定可以選「這區可以拿」要顯示哪幾種：技能寶石、輔助寶石、裝備道具、通貨、聯盟獎勵"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-16",
                                                           "Version":  "0.9.3",
