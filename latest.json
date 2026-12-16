@@ -239,12 +239,20 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.4",
+                                        "Version":  "0.9.5",
                                         "Date":  "2026-12-16",
-                                        "Zip":  "releases/CampaignCheck-0.9.4.zip",
-                                        "Sha256":  "9118b33718305e44c68754a6123f4791ec842dc0a05dbe1ab2c9f116a14dcc0b",
-                                        "Size":  51040,
+                                        "Zip":  "releases/CampaignCheck-0.9.5.zip",
+                                        "Sha256":  "53733af2f5e5b22edc13af8fe29eddd5c3d0b70b1b540d4b2dadbbea6b701acb",
+                                        "Size":  51294,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-16",
+                                                          "Version":  "0.9.5",
+                                                          "Items":  [
+                                                                        "設定視窗的按鈕和勾選框不會再被鍵盤誤按（之前可能用 Shift+Tab 開設定後按空白鍵，模式被切成重練）",
+                                                                        "重練模式下「這區可以拿」灰掉時，旁邊會寫原因"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-16",
                                                           "Version":  "0.9.4",
