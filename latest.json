@@ -1,11 +1,18 @@
 {
     "Hub":  {
-                "Version":  "1.7.0",
+                "Version":  "1.7.1",
                 "Date":  "2026-12-16",
-                "Zip":  "releases/PoeHub-1.7.0.zip",
-                "Sha256":  "ddb1e5612e214c4576fcfd13b6ea9cd1198ade68b9fa190d9ff05b0c5ea01109",
-                "Size":  608091,
+                "Zip":  "releases/PoeHub-1.7.1.zip",
+                "Sha256":  "f8eafe50f843db639988987b0f8871752d06ea5d4c4e6e5176a6a0f9196304af",
+                "Size":  608093,
                 "Notes":  [
+                              {
+                                  "Date":  "2026-12-16",
+                                  "Version":  "1.7.1",
+                                  "Items":  [
+                                                "「開荒清單」只有開季、重練才用，第一次設定時預設不跟著工具中心自動開，要用再手動開"
+                                            ]
+                              },
                               {
                                   "Date":  "2026-12-16",
                                   "Version":  "1.7.0",
@@ -341,6 +348,7 @@
                         "Folder":  "CampaignCheck",
                         "Exe":  "CampaignCheck.exe",
                         "Desc":  "開荒時懸浮在遊戲上的劇情獎勵清單，只列你想拿的，按住 Ctrl+Shift 才點得到。",
+                        "Manual":  true,
                         "Games":  [
                                       "POE2"
                                   ],
