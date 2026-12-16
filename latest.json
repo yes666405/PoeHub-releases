@@ -239,12 +239,21 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.2",
+                                        "Version":  "0.9.3",
                                         "Date":  "2026-12-16",
-                                        "Zip":  "releases/CampaignCheck-0.9.2.zip",
-                                        "Sha256":  "919cf54886009db2cc28388f5d287dce9cbb6827d564f21530958e7d36afffa9",
-                                        "Size":  38104,
+                                        "Zip":  "releases/CampaignCheck-0.9.3.zip",
+                                        "Sha256":  "a785389c8c533c46d72faca84d0b3bb4bcd9a9114dd275edec8b42d8d3fe976a",
+                                        "Size":  47479,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-16",
+                                                          "Version":  "0.9.3",
+                                                          "Items":  [
+                                                                        "清單最上面顯示主線：這一區要做什麼、怎麼找路（資料取自 poe2way）",
+                                                                        "每個獎勵目標先寫地點（大字），並顯示照主線還要走幾區",
+                                                                        "設定可以分開調字體大小、清單寬度、最多顯示幾個目標，主線和找路提示可以關掉"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-16",
                                                           "Version":  "0.9.2",
