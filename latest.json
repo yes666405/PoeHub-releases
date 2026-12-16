@@ -239,12 +239,20 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.8",
+                                        "Version":  "0.9.9",
                                         "Date":  "2026-12-17",
-                                        "Zip":  "releases/CampaignCheck-0.9.8.zip",
-                                        "Sha256":  "728a30e7b56108d4ada5db551b85aec96ea48855d51e0f97fa2669b54cf924c9",
-                                        "Size":  52702,
+                                        "Zip":  "releases/CampaignCheck-0.9.9.zip",
+                                        "Sha256":  "2e82aeef77d3be432cd60a96a2041f52bf121b94d08f4559fe9fe2836084c4e8",
+                                        "Size":  53294,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-17",
+                                                          "Version":  "0.9.9",
+                                                          "Items":  [
+                                                                        "清單標題列右邊多一個齒輪：按住 Ctrl+Shift 點它就開設定，不用再到系統匣右鍵",
+                                                                        "清單打勾有小動畫：先打勾、劃線，再淡出"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-17",
                                                           "Version":  "0.9.8",
