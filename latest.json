@@ -239,12 +239,20 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.6",
+                                        "Version":  "0.9.7",
                                         "Date":  "2026-12-17",
-                                        "Zip":  "releases/CampaignCheck-0.9.6.zip",
-                                        "Sha256":  "2eb6df380ea409279cf0fe363906c79aaab42a86d2546fc1720a13293939548f",
-                                        "Size":  51676,
+                                        "Zip":  "releases/CampaignCheck-0.9.7.zip",
+                                        "Sha256":  "f461e463430118ba0fd9b84702e654dc3c08665f3a63e7cde0775b888f181af4",
+                                        "Size":  51768,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-17",
+                                                          "Version":  "0.9.7",
+                                                          "Items":  [
+                                                                        "有勾要拿的獎勵頭目不再重複列在主線，只顯示在下面的獎勵清單",
+                                                                        "貝伊拉、鴉鈴、迷霧之王不是必打的，主線一律不列；獵場的主線改成直接前往奧格姆農地"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-17",
                                                           "Version":  "0.9.6",
