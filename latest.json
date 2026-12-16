@@ -239,12 +239,19 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.1",
+                                        "Version":  "0.9.2",
                                         "Date":  "2026-12-16",
-                                        "Zip":  "releases/CampaignCheck-0.9.1.zip",
-                                        "Sha256":  "78548fbd5bd3bab70f337ba9f1855f157ce1a922e04ba549123e5d606e6acce9",
-                                        "Size":  38091,
+                                        "Zip":  "releases/CampaignCheck-0.9.2.zip",
+                                        "Sha256":  "919cf54886009db2cc28388f5d287dce9cbb6827d564f21530958e7d36afffa9",
+                                        "Size":  38104,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-16",
+                                                          "Version":  "0.9.2",
+                                                          "Items":  [
+                                                                        "修正：設定視窗按關閉後程式會卡住、當掉"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-16",
                                                           "Version":  "0.9.1",
