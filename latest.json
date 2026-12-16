@@ -103,13 +103,20 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.1.4",
+                                   "Version":  "2.1.5",
                                    "Date":  "2026-12-16",
-                                   "Zip":  "releases/PoeTrade-2.1.4.zip",
-                                   "Sha256":  "6f9beb8971f434d6319d6adaa7eabef610640e911cb4f90a358aaea4e35db52c",
-                                   "Size":  146153589,
+                                   "Zip":  "releases/PoeTrade-2.1.5.zip",
+                                   "Sha256":  "b8648c005a0ed40b8e48514aedf7e6b634accce18487546dce6978214e6fb39a",
+                                   "Size":  146153627,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-16",
+                                                     "Version":  "2.1.5",
+                                                     "Items":  [
+                                                                   "POE2 同名的傳奇（例如法器版的「死亡之聲」）查得到了，不再解析失敗"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-16",
                                                      "Version":  "2.1.4",
