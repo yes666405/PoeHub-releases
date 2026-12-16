@@ -239,12 +239,20 @@
                                                     ]
                                       },
                   "CampaignCheck":  {
-                                        "Version":  "0.9.7",
+                                        "Version":  "0.9.8",
                                         "Date":  "2026-12-17",
-                                        "Zip":  "releases/CampaignCheck-0.9.7.zip",
-                                        "Sha256":  "f461e463430118ba0fd9b84702e654dc3c08665f3a63e7cde0775b888f181af4",
-                                        "Size":  51768,
+                                        "Zip":  "releases/CampaignCheck-0.9.8.zip",
+                                        "Sha256":  "728a30e7b56108d4ada5db551b85aec96ea48855d51e0f97fa2669b54cf924c9",
+                                        "Size":  52702,
                                         "Notes":  [
+                                                      {
+                                                          "Date":  "2026-12-17",
+                                                          "Version":  "0.9.8",
+                                                          "Items":  [
+                                                                        "清單打勾有小動畫：先打勾、劃線，再淡出，不會瞬間消失",
+                                                                        "貝伊拉、鴉鈴、迷霧之王不是必打的，主線一律不列；有勾要拿的獎勵頭目也不在主線重複列"
+                                                                    ]
+                                                      },
                                                       {
                                                           "Date":  "2026-12-17",
                                                           "Version":  "0.9.7",
