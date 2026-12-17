@@ -1,11 +1,18 @@
 {
     "Hub":  {
-                "Version":  "1.8.0",
-                "Date":  "2026-12-16",
-                "Zip":  "releases/PoeHub-1.8.0.zip",
-                "Sha256":  "5a862c7807c84d23d8691735e40146eaff3996d9a8a1ae62fef36315a98bb2ad",
-                "Size":  608183,
+                "Version":  "1.9.0",
+                "Date":  "2026-12-17",
+                "Zip":  "releases/PoeHub-1.9.0.zip",
+                "Sha256":  "954a609e7d594de5a0cc8799bf0f2965d4c67c6ead77ce63ead68b378616c7a1",
+                "Size":  613861,
                 "Notes":  [
+                              {
+                                  "Date":  "2026-12-17",
+                                  "Version":  "1.9.0",
+                                  "Items":  [
+                                                "設定頁可以建立「POE1／POE2＋工具中心」桌面捷徑：點了同時開遊戲和工具中心，也可以釘選到工作列"
+                                            ]
+                              },
                               {
                                   "Date":  "2026-12-16",
                                   "Version":  "1.8.0",
