@@ -110,13 +110,20 @@
                                             ]
                               },
                   "PoeTrade":  {
-                                   "Version":  "2.1.6",
+                                   "Version":  "2.1.7",
                                    "Date":  "2026-12-17",
-                                   "Zip":  "releases/PoeTrade-2.1.6.zip",
-                                   "Sha256":  "aa64c72119e0c27a8dab3d9cdcf86a0372a6db1e4da20d9b79366857f5320270",
-                                   "Size":  146153666,
+                                   "Zip":  "releases/PoeTrade-2.1.7.zip",
+                                   "Sha256":  "519488500520395861caae10c982ff86177d2eda44cea9888b673777419ee961",
+                                   "Size":  146153623,
                                    "Parts":  2,
                                    "Notes":  [
+                                                 {
+                                                     "Date":  "2026-12-17",
+                                                     "Version":  "2.1.7",
+                                                     "Items":  [
+                                                                   "破裂、褻瀆詞的標籤可以點：改成用一般詞搜尋，結果比較多；再點一下改回來"
+                                                               ]
+                                                 },
                                                  {
                                                      "Date":  "2026-12-17",
                                                      "Version":  "2.1.6",
