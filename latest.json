@@ -80,12 +80,19 @@
             },
     "Tools":  {
                   "NSNinja":  {
-                                  "Version":  "2.3.3",
-                                  "Date":  "2026-12-13",
-                                  "Zip":  "releases/NSNinja-2.3.3.zip",
-                                  "Sha256":  "ecd984b237bbd2901dec0446fdd10af6f67c371067acd3c31ba8e2f63b2ca5af",
-                                  "Size":  490645,
+                                  "Version":  "2.3.4",
+                                  "Date":  "2026-12-17",
+                                  "Zip":  "releases/NSNinja-2.3.4.zip",
+                                  "Sha256":  "34507a2f0b2632d7b33e4f6721e50a63da433002799dce137a6e95713c8ccb2d",
+                                  "Size":  491086,
                                   "Notes":  [
+                                                {
+                                                    "Date":  "2026-12-17",
+                                                    "Version":  "2.3.4",
+                                                    "Items":  [
+                                                                  "修正 POE2 過濾器載入失敗（找不到 Crimson Copper 等基礎類型）：更新後讓 NSNinja 重新產生一次過濾器就好"
+                                                              ]
+                                                },
                                                 {
                                                     "Date":  "2026-12-13",
                                                     "Version":  "2.3.3",
