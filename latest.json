@@ -264,12 +264,22 @@
                                               ]
                                 },
                   "ExpeditionPrice":  {
-                                          "Version":  "1.6.0",
+                                          "Version":  "1.6.1",
                                           "Date":  "2026-12-23",
-                                          "Zip":  "releases/ExpeditionPrice-1.6.0.zip",
-                                          "Sha256":  "5487b379e43b5013299ac2c30f73a8bd2f7a5c8cc9eefc98a569a947a8cf9c82",
-                                          "Size":  3165327,
+                                          "Zip":  "releases/ExpeditionPrice-1.6.1.zip",
+                                          "Sha256":  "0a7e5b755660ea6acf9d5c9d1587fde47395301fa67587400bfc9f728684034e",
+                                          "Size":  3169531,
                                           "Notes":  [
+                                                        {
+                                                            "Date":  "2026-12-23",
+                                                            "Version":  "1.6.1",
+                                                            "Items":  [
+                                                                          "祭祀價格選「按關閉才收起」時的修正（預設用法不受影響）：",
+                                                                          "畫格子時關掉祭祀面板，不會再點不到遊戲",
+                                                                          "按「關閉」後不會又自己標出價格；很快重開面板會重新標價",
+                                                                          "換成探險後按「重新辨識」，不會把探險價格收掉"
+                                                                      ]
+                                                        },
                                                         {
                                                             "Date":  "2026-12-23",
                                                             "Version":  "1.6.0",
